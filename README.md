@@ -1,4 +1,4 @@
-# Black-hole-simulation
+# Black-hole-simulation on Integrated AMD Radeon 860M
 Interstellar black-hole!(Gargantua) in C++ :)
 
 ## Physics & Mathematics
